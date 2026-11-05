@@ -8,7 +8,7 @@ window.SITE_SEARCH = [
   {
     "title": "Tom Gannon",
     "page": "Home",
-    "text": "I help run the UCR Representation and Lie Theory seminar.",
+    "text": "I also help run the UCR Representation and Lie Theory seminar.",
     "url": "index.html#entry-2"
   },
   {
