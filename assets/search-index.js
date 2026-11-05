@@ -8,7 +8,7 @@ window.SITE_SEARCH = [
   {
     "title": "Tom Gannon",
     "page": "Home",
-    "text": "I help run the UCR Representation and Lie Theory seminar, and this Summer I'll be a Research Member at the Representation Theory Under the Influence of Quantum Field Theory program at SLMath (MSRI).",
+    "text": "I help run the UCR Representation and Lie Theory seminar.",
     "url": "index.html#entry-2"
   },
   {
