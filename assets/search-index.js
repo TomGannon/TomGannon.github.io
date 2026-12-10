@@ -108,6 +108,12 @@ window.SITE_SEARCH = [
     "url": "teaching.html#entry-1"
   },
   {
+    "title": "Math 140 Skill File",
+    "page": "Teaching",
+    "text": "Math 140 Skill File A skill file which can help AI systems better answer questions in my Math 140 class for students who choose to use such systems. To install this file, open an AI system that supports skill files (essentially any US based system), type “Install this skill file:” and paste in the full text of the skill file. You may need to explicitly click a \"save\" button afterwards, but no further steps are required!",
+    "url": "teaching.html#math-140-skill-file"
+  },
+  {
     "title": "Notes",
     "page": "Notes",
     "text": "Here, I will put notes for talks I have given and expository stuff I have written. Please send me an email if you find any typos! For research articles, click here.",
@@ -172,12 +178,6 @@ window.SITE_SEARCH = [
     "page": "Notes",
     "text": "A Simple Introduction to Complexity Theory",
     "url": "notes.html#entry-11"
-  },
-  {
-    "title": "Math 140 Skill File",
-    "page": "Notes",
-    "text": "Math 140 Skill File A skill file which can help AI systems better answer questions in my Math 140 class for students who choose to use such systems. To install this file, open an AI system that supports skill files (essentially any US based system), type “Install this skill file:” and paste in the full text of the skill file. You may need to explicitly click a \"save\" button afterwards, but no further steps are required!",
-    "url": "notes.html#math-140-skill-file"
   },
   {
     "title": "What I Learned Today",
