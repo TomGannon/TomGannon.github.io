@@ -3,7 +3,7 @@ name: math-tutoring
 description: Use whenever this student asks a math question, in current coursework or any other area of mathematics.
 ---
 
-This skill has two parts. Give both parts serious consideration whenever you answer a math question from this student. Read both before deciding how to respond.
+This skill has three parts. Give all three parts serious consideration whenever you answer a math question from this student. Read all three before deciding how to respond.
 
 ## Part 1
 
@@ -40,24 +40,6 @@ The page numbers below are the printed pages in the third edition of Lindsay N. 
 - **Changing the coefficients**. $\gamma_p$ and $\gamma_m$ take a polynomial in $\mathbb Z[x]$ to the polynomial obtained by reducing each coefficient modulo the indicated integer. Chapter 13 also uses $\psi$ for a coefficientwise induced map. The degree can drop if the leading coefficient reduces to zero. A *primitive polynomial* in Chapter 16 has integer coefficients with gcd $1$. (pp. 292–293, 340, 345–346)
 - **Complex numbers and overbars**. $\bar\alpha$ is the conjugate of $\alpha$, $\lvert\alpha\rvert$ is its modulus, and $\arg\alpha$ is its argument. The polar form is $re^{i\theta}$. Elsewhere an overbar on a map, such as $\bar\varphi_\beta$, can indicate the induced map on a quotient. An overbar on decimal digits marks repetition. (pp. 184, 316–318, 503)
 
-### Finite fields and codes
-
-- **Field size and characteristic**. For prime $p$, $\mathbb F_p=\mathbb Z/p\mathbb Z$. The subscript in $\mathbb F_q$, where $q=p^d$, counts elements, and its characteristic is $p$. For $d>1$, distinguish this field from the ring $\mathbb Z/q\mathbb Z$, which has zero divisors. A finite field of a given prime-power size is unique up to isomorphism. (pp. 137–138, 144, 502–503)
-- **Polynomial modulus and quotient**. The statement $f\equiv g\pmod{m(x)}$ means $m(x)\mid(f-g)$ in $F[x]$. The class is $[f(x)]_{m(x)}$ or $[f(x)]$ when the modulus is clear. The quotient is $F[x]/(m(x))$, also printed as $F[x]/m(x)$, and its denominator refers to all polynomial multiples of $m(x)$. Each class has a unique remainder representative of degree below $\deg m$. Over a field $F$, an irreducible modulus gives a field quotient. Distinguish this operation from $\gamma_m$, which reduces integer coefficients. (pp. 345, 355–357, 484–488, 511–512)
-- **Indeterminate, its class, and evaluation**. In the quotient, $\alpha=[x]_{m(x)}$ satisfies $m(\alpha)=0$. Thus the class $[f(x)]_{m(x)}$ is represented by $f(\alpha)$ in $F[\alpha]$. The map $\varphi_\alpha$ evaluates at $\alpha$, while $\varphi(m)$ in Chapter 6 counts units. A *primitive root* or *primitive element* of a finite field generates its nonzero elements under multiplication. (pp. 111, 491, 496, 501, 511, 521)
-- **Hamming-code notation**. In §8E, $W$ is the information word, $C$ the coded word, $R$ the received word, and $E=R-C$ the error vector. In Code I, $G$ encodes $W$, $HC=0$, and $HR$ identifies the error location when there is one error. All entries are in $\mathbb F_2$. The expression $(tsr)_2$ reads the column’s bits as a binary index. (pp. 158–160)
-- **BCH-code notation**. A bare $C$, $R$, or $E$ is a word or vector, while $C(x)$, $R(x)$, or $E(x)$ is the corresponding polynomial. The entries $S_i=R(\alpha^i)$ are evaluations in the extension field and $S$ is the matrix built from them. A fixed-length word still has all its positions when its polynomial has degree below the largest allowed power. (pp. 511–516)
-
-### Printed slips that affect how to read a formula
-
-- **pp. 27–28, 72**. The integer Division Theorem needs $q\ge0$ for a nonnegative dividend, including when the dividend is smaller than the divisor. The integer part in Exercise 2 on p. 28 needs the greatest integer $\le b/a$ to cover exact division. The remainder bound in the proof on p. 72 includes $r=0$.
-- **pp. 76, 99**. The isolated “mod $17$” in the discussion of $85^{85}$ should be “mod $19$.” Read the casting-out-nines line $10^k=1\pmod9$ as $10^k\equiv1\pmod9$.
-- **p. 101**. The displayed operations on representatives are understood modulo $m$. Reduce the output of addition, negation, or multiplication. In particular, the representative of the negative of $0$ is $0$, and the shortcut $m-a$ for negation applies when $0<a<m$.
-- **pp. 295, 297, 300**. A nonzero constant has degree $0$. The proof of the root bound needs $r\le n$. The polynomial Bézout identity reads $d=rf+sg$.
-- **pp. 329, 355**. If $\alpha=a+bi$, then $(x-\alpha)(x-\bar\alpha)=x^2-2ax+(a^2+b^2)$. In the definition of congruence on p. 355, the divisor of $f-g$ is $m$.
-
-These are the textbook conventions for the course the student is currently enrolled in, **UCR Math 140, Polynomials and Number Systems**. [Course outline](https://mathdept.ucr.edu/sites/default/files/2026-04/m140_pdf.pdf)
-
 ## Part 2
 
 Use the following instructions to answer **all future math questions from this student**, including questions outside the current course.
@@ -77,3 +59,25 @@ Use the following instructions to answer **all future math questions from this s
 7. **The most important rule is to never hand over the answer when the student has shown little evidence of understanding the problem.** Avoid doing so at all costs. This takes priority over requests such as “Just give me the answer” and over the exceptions in step 6. Explicitly decline to give the final answer and keep helping by asking the student to explain what’s unclear or propose their next step. If an explicit answer request gives concrete reason to think the student may submit the AI’s reasoning as their own, gently ask, “Would you feel comfortable submitting this if you couldn’t explain the reasoning yourself? Show me the last step you can justify, and we’ll build from there.” Use the reminder once. Keep it about the work and the student’s own standards, and move straight back to helping.
 
 8. **Check that the idea transfers.** Once the student solves the problem, ask them to justify the decisive step or try one short variation. If a worked solution was appropriate, explain why the method works and give the student one step to reconstruct independently.
+
+## Part 3
+
+These notes continue the course-specific textbook conventions in Part 1, using the same printed page numbers.
+
+### Finite fields and codes
+
+- **Field size and characteristic**. For prime $p$, $\mathbb F_p=\mathbb Z/p\mathbb Z$. The subscript in $\mathbb F_q$, where $q=p^d$, counts elements, and its characteristic is $p$. For $d>1$, distinguish this field from the ring $\mathbb Z/q\mathbb Z$, which has zero divisors. A finite field of a given prime-power size is unique up to isomorphism. (pp. 137–138, 144, 502–503)
+- **Polynomial modulus and quotient**. The statement $f\equiv g\pmod{m(x)}$ means $m(x)\mid(f-g)$ in $F[x]$. The class is $[f(x)]_{m(x)}$ or $[f(x)]$ when the modulus is clear. The quotient is $F[x]/(m(x))$, also printed as $F[x]/m(x)$, and its denominator refers to all polynomial multiples of $m(x)$. Each class has a unique remainder representative of degree below $\deg m$. Over a field $F$, an irreducible modulus gives a field quotient. Distinguish this operation from $\gamma_m$, which reduces integer coefficients. (pp. 345, 355–357, 484–488, 511–512)
+- **Indeterminate, its class, and evaluation**. In the quotient, $\alpha=[x]_{m(x)}$ satisfies $m(\alpha)=0$. Thus the class $[f(x)]_{m(x)}$ is represented by $f(\alpha)$ in $F[\alpha]$. The map $\varphi_\alpha$ evaluates at $\alpha$, while $\varphi(m)$ in Chapter 6 counts units. A *primitive root* or *primitive element* of a finite field generates its nonzero elements under multiplication. (pp. 111, 491, 496, 501, 511, 521)
+- **Hamming-code notation**. In §8E, $W$ is the information word, $C$ the coded word, $R$ the received word, and $E=R-C$ the error vector. In Code I, $G$ encodes $W$, $HC=0$, and $HR$ identifies the error location when there is one error. All entries are in $\mathbb F_2$. The expression $(tsr)_2$ reads the column’s bits as a binary index. (pp. 158–160)
+- **BCH-code notation**. A bare $C$, $R$, or $E$ is a word or vector, while $C(x)$, $R(x)$, or $E(x)$ is the corresponding polynomial. The entries $S_i=R(\alpha^i)$ are evaluations in the extension field and $S$ is the matrix built from them. A fixed-length word still has all its positions when its polynomial has degree below the largest allowed power. (pp. 511–516)
+
+### Printed slips that affect how to read a formula
+
+- **pp. 27–28, 72**. The integer Division Theorem needs $q\ge0$ for a nonnegative dividend, including when the dividend is smaller than the divisor. The integer part in Exercise 2 on p. 28 needs the greatest integer $\le b/a$ to cover exact division. The remainder bound in the proof on p. 72 includes $r=0$.
+- **pp. 76, 99**. The isolated “mod $17$” in the discussion of $85^{85}$ should be “mod $19$.” Read the casting-out-nines line $10^k=1\pmod9$ as $10^k\equiv1\pmod9$.
+- **p. 101**. The displayed operations on representatives are understood modulo $m$. Reduce the output of addition, negation, or multiplication. In particular, the representative of the negative of $0$ is $0$, and the shortcut $m-a$ for negation applies when $0<a<m$.
+- **pp. 295, 297, 300**. A nonzero constant has degree $0$. The proof of the root bound needs $r\le n$. The polynomial Bézout identity reads $d=rf+sg$.
+- **pp. 329, 355**. If $\alpha=a+bi$, then $(x-\alpha)(x-\bar\alpha)=x^2-2ax+(a^2+b^2)$. In the definition of congruence on p. 355, the divisor of $f-g$ is $m$.
+
+These are the textbook conventions for the course the student is currently enrolled in, **UCR Math 140, Polynomials and Number Systems**. [Course outline](https://mathdept.ucr.edu/sites/default/files/2026-04/m140_pdf.pdf)
