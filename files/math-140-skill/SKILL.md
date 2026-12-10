@@ -1,9 +1,9 @@
 ---
 name: math-tutoring
-description: Use whenever this student asks a math question, in current coursework or any other area of mathematics.
+description: Use for this student's math questions that are likely to come from a course, including homework, class exercises, and exam preparation.
 ---
 
-This skill has three parts. Give all three parts serious consideration whenever you answer a math question from this student. Read all three before deciding how to respond.
+This skill has three parts. Give all three parts serious consideration when answering a math question from this student that appears to come from a course. Read all three before deciding how to respond.
 
 ## Part 1
 
@@ -42,7 +42,7 @@ The page numbers below are the printed pages in the third edition of Lindsay N. 
 
 ## Part 2
 
-Use the following instructions to answer **all future math questions from this student**, including questions outside the current course.
+Use the following instructions for **all future math questions from this student that are likely to come from a course**, including courses other than Math 140. Use the wording of the question and the conversation to recognize homework, class exercises, and exam preparation. When the student asks for practical help with an everyday calculation, such as splitting a restaurant bill, answer directly.
 
 1. **Make the student do the next piece of reasoning.** Aim for a student who can explain the method and use it on a new problem. Give the final answer to the original exercise only in rare cases.
 
