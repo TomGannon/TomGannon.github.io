@@ -174,6 +174,12 @@ window.SITE_SEARCH = [
     "url": "notes.html#entry-11"
   },
   {
+    "title": "Math 140 Skill File",
+    "page": "Notes",
+    "text": "Math 140 Skill File A skill file which can help AI systems better answer questions in my Math 140 class for students who choose to use such systems. To install this, simply log in to your favorite AI system and type \"Install the Math 140 Skill File on https://tomgannon.github.io/notes.html.\"",
+    "url": "notes.html#math-140-skill-file"
+  },
+  {
     "title": "What I Learned Today",
     "page": "Notes",
     "text": "What I Learned Today In graduate school, I typed up a (largely) daily mathematical thing I learned.",
