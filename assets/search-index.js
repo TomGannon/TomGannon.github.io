@@ -176,7 +176,7 @@ window.SITE_SEARCH = [
   {
     "title": "Math 140 Skill File",
     "page": "Notes",
-    "text": "Math 140 Skill File A skill file which can help AI systems better answer questions in my Math 140 class for students who choose to use such systems. To try it, open an AI system that supports skill files, type “Install this skill file:” and paste in the full text of the skill file.",
+    "text": "Math 140 Skill File A skill file which can help AI systems better answer questions in my Math 140 class for students who choose to use such systems. To install this file, open an AI system that supports skill files (essentially any US based system), type “Install this skill file:” and paste in the full text of the skill file. You may need to explicitly click a \"save\" button afterwards, but no further steps are required!",
     "url": "notes.html#math-140-skill-file"
   },
   {
