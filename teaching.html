@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="assets/site.css">
   <script src="assets/search-index.js" defer></script>
   <script src="assets/site.js" defer></script>
+  <script src="assets/odd-numbers.js" defer></script>
   <script data-goatcounter="https://tomgannon.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -32,9 +33,16 @@
   <p>A skill file which can help AI systems better answer questions in my Math 140 class for students who choose to use such systems. To install this file, open an AI system that supports skill files (essentially any US based system), type “Install this skill file:” and paste in <a href="files/math-140-skill/SKILL.md">the full text of the skill file</a>. You may need to explicitly click a &quot;save&quot; button afterwards, but no further steps are required!</p>
 </section>
 
+<hr class="teaching-divider">
 <figure id="odd-numbers">
-  <img src="assets/odd-numbers.gif" width="1000" height="740"
-       alt="Rows of 3, 5, 7, 9, 11, and 13 tiles fold into L shapes around a single tile, building successively larger squares up to 7 by 7.">
+  <button class="animation-toggle" type="button" aria-controls="odd-numbers-video" hidden>
+    <span>Play</span>
+  </button>
+  <video id="odd-numbers-video" width="1000" height="740" controls autoplay muted loop playsinline
+         poster="assets/odd-numbers.png" src="assets/odd-numbers.mp4"
+         aria-label="Rows of 3, 5, 7, 9, 11, and 13 tiles fold into L shapes around a single tile, building successively larger squares up to 7 by 7.">
+    <a href="assets/odd-numbers.gif">Open the animated GIF</a>
+  </video>
   <figcaption>The sum of the first <var>n</var> odd numbers is <var>n</var><sup>2</sup>.</figcaption>
 </figure>
 

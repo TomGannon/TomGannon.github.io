@@ -33,9 +33,24 @@ p{margin:0 0 14px}
 .contact p{margin-bottom:12px}
 .content-page>p{line-height:1.65}
 .content-page>section:first-of-type{margin-top:66px}
-#odd-numbers{max-width:560px;margin:48px auto 0;text-align:center;scroll-margin-top:80px}
-#odd-numbers img{display:block;width:100%;height:auto}
+.teaching-divider{margin:40px 0;border:0;border-top:2px solid #91adb5}
+#odd-numbers{position:relative;max-width:560px;margin:0 auto;text-align:center;scroll-margin-top:104px}
+#odd-numbers video{display:block;width:100%;height:auto;background:#193c33}
 #odd-numbers figcaption{margin-top:12px;font-size:16px;line-height:1.5}
+.animation-toggle{position:absolute;z-index:1;top:12px;right:12px;display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100px;height:38px;padding:0;border:0;border-radius:20px;background:#fff;color:#193c33;font-size:15px;font-weight:700}
+.animation-toggle:hover{background:#d9f0e6}
+.animation-toggle:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.animation-toggle::before{content:"";border-left:11px solid currentColor;border-block:7px solid transparent}
+.animation-toggle.is-playing::before{box-sizing:border-box;width:11px;height:14px;border:0;border-inline:4px solid currentColor}
+@media(max-width:599px){
+  .animation-toggle{width:38px;top:6px;right:6px}
+  .animation-toggle span{display:none}
+}
+@media(max-width:359px){
+  .animation-toggle{position:static;margin-bottom:10px;width:100px;border:1px solid currentColor}
+  .animation-toggle span{display:inline}
+  .animation-toggle:focus-visible{outline-color:var(--teal)}
+}
 h2{font-size:19px;line-height:1.4;font-style:italic;font-weight:400;margin:18px 0 8px 20px}
 ul{padding-left:20px;margin:0 0 18px;list-style-type:square}
 li{padding-left:0;margin-bottom:10px;line-height:1.45;scroll-margin-top:80px}
