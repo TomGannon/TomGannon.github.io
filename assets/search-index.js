@@ -114,6 +114,12 @@ window.SITE_SEARCH = [
     "url": "teaching.html#math-140-skill-file"
   },
   {
+    "title": "Sum of odd numbers",
+    "page": "Teaching",
+    "text": "The sum of the first n odd numbers is n².",
+    "url": "teaching.html#odd-numbers"
+  },
+  {
     "title": "Notes",
     "page": "Notes",
     "text": "Here, I will put notes for talks I have given and expository stuff I have written. Please send me an email if you find any typos! For research articles, click here.",
