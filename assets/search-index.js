@@ -128,31 +128,31 @@ window.SITE_SEARCH = [
   {
     "title": "Functoriality of Coulomb Branches: Talk Notes",
     "page": "Notes",
-    "text": "Functoriality of Coulomb Branches: Talk Notes Combined notes of a talk I gave at the Categorification and Symplectic Duality Workshop at Northeastern and from a talk I gave at the Informal String-Math Seminar at UC Berkeley, both in 2025.",
+    "text": "Functoriality of Coulomb Branches: Talk Notes - Combined notes of a talk I gave at the Categorification and Symplectic Duality Workshop at Northeastern and from a talk I gave at the Informal String-Math Seminar at UC Berkeley, both in 2025.",
     "url": "notes.html#entry-2"
   },
   {
     "title": "Proof of the Ginzburg-Kazhdan Conjecture: Talk Notes",
     "page": "Notes",
-    "text": "Proof of the Ginzburg-Kazhdan Conjecture: Talk Notes Expanded notes of a talk I gave at the Gone Fishing Conference at Northwestern in 2024.",
+    "text": "Proof of the Ginzburg-Kazhdan Conjecture: Talk Notes - Expanded notes of a talk I gave at the Gone Fishing Conference at Northwestern in 2024.",
     "url": "notes.html#entry-3"
   },
   {
     "title": "Categorical Representation Theory and the Coarse Quotient",
     "page": "Notes",
-    "text": "Categorical Representation Theory and the Coarse Quotient Slides of a talk I gave in December 2021 in the representation theory seminars at the University of Toronto and Academia Sinica.",
+    "text": "Categorical Representation Theory and the Coarse Quotient - Slides of a talk I gave in December 2021 in the representation theory seminars at the University of Toronto and Academia Sinica.",
     "url": "notes.html#entry-4"
   },
   {
     "title": "Recovering Lie(G)-modules from the Weyl Group Action",
     "page": "Notes",
-    "text": "Recovering Lie(G)-modules from the Weyl Group Action Slides of a talk I gave in November 2020 in the Texas A&M Geometry seminar about my thesis, written for an audience of algebraic geometers.",
+    "text": "Recovering Lie(G)-modules from the Weyl Group Action - Slides of a talk I gave in November 2020 in the Texas A&M Geometry seminar about my thesis, written for an audience of algebraic geometers.",
     "url": "notes.html#entry-5"
   },
   {
     "title": "Beilinson-Bernstein Localization Theorem",
     "page": "Notes",
-    "text": "Beilinson-Bernstein Localization Theorem Informal notes about the motivation and proof of the Beilinson-Bernstein Localization Theorem.",
+    "text": "Beilinson-Bernstein Localization Theorem - Informal notes about the motivation and proof of the Beilinson-Bernstein Localization Theorem.",
     "url": "notes.html#entry-6"
   },
   {
@@ -176,7 +176,7 @@ window.SITE_SEARCH = [
   {
     "title": "Arrow's Impossibility Theorem",
     "page": "Notes",
-    "text": "Arrow's Impossibility Theorem You can also check out a video of the talk here!",
+    "text": "Arrow's Impossibility Theorem - You can also check out a video of the talk here!",
     "url": "notes.html#entry-10"
   },
   {
@@ -188,25 +188,25 @@ window.SITE_SEARCH = [
   {
     "title": "What I Learned Today",
     "page": "Notes",
-    "text": "What I Learned Today In graduate school, I typed up a (largely) daily mathematical thing I learned.",
+    "text": "What I Learned Today - In graduate school, I typed up a (largely) daily mathematical thing I learned.",
     "url": "notes.html#entry-12"
   },
   {
     "title": "How to Run a Math Group",
     "page": "Notes",
-    "text": "How to Run a Math Group Featured in the December 2020 Notices of the AMS.",
+    "text": "How to Run a Math Group - Featured in the December 2020 Notices of the AMS.",
     "url": "notes.html#entry-13"
   },
   {
     "title": "What is a Scheme?",
     "page": "Notes",
-    "text": "What is a Scheme? Featured in the December 2017 Notices of the AMS.",
+    "text": "What is a Scheme? - Featured in the December 2017 Notices of the AMS.",
     "url": "notes.html#entry-14"
   },
   {
     "title": "AMS Graduate Student Blog",
     "page": "Notes",
-    "text": "AMS Graduate Student Blog In graduate school, I was a regular contributor to the AMS graduate student blog.",
+    "text": "AMS Graduate Student Blog - In graduate school, I was a regular contributor to the AMS graduate student blog.",
     "url": "notes.html#entry-15"
   },
   {
