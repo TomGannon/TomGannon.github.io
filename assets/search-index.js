@@ -104,19 +104,19 @@ window.SITE_SEARCH = [
   {
     "title": "Teaching",
     "page": "Teaching",
-    "text": "All of my course announcements will be done on Canvas (e-Learn). If you will be in one of my classes, I look forward to meeting you and working with you!",
+    "text": "This part of my website will be devoted to the course I'm currently teaching, Math 140! Here are some files which will be relevant to the course.",
     "url": "teaching.html#entry-1"
   },
   {
     "title": "Math 140 Skill File",
     "page": "Teaching",
-    "text": "Math 140 Skill File A skill file which can help AI systems better answer questions in my Math 140 class for students who choose to use such systems. To install this file, open an AI system that supports skill files (essentially any US based system), type “Install this skill file:” and paste in the full text of the skill file. You may need to explicitly click a \"save\" button afterwards, but no further steps are required!",
+    "text": "Math 140 Skill File - A skill file which can help AI systems better answer questions in my Math 140 class for students who choose to use such systems. To install this file, open an AI system that supports skill files (essentially any US based system), type “Install this skill file:” and paste in the full text of the skill file. You may need to explicitly click a \"save\" button afterwards, but no further steps are required!",
     "url": "teaching.html#math-140-skill-file"
   },
   {
     "title": "Sum of odd numbers",
     "page": "Teaching",
-    "text": "The sum of the first n odd numbers is n².",
+    "text": "Fun math gifs: The sum of the first n odd numbers is n².",
     "url": "teaching.html#odd-numbers"
   },
   {
