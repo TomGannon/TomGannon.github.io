@@ -14,7 +14,7 @@ window.SITE_SEARCH = [
   {
     "title": "Tom Gannon",
     "page": "Home",
-    "text": "Here is a copy of my CV. It was last updated October 2026.",
+    "text": "Here is a copy of my CV. It was last updated January 2027.",
     "url": "index.html#entry-3"
   },
   {
@@ -22,6 +22,12 @@ window.SITE_SEARCH = [
     "page": "Research",
     "text": "My research focus is geometric representation theory, but I'm more broadly interested in its connections to algebraic geometry, mathematical physics, the Langlands program, and homotopy theory.",
     "url": "research.html#entry-1"
+  },
+  {
+    "title": "The Campana-Peternell Conjecture Implies the D-affine Conjecture",
+    "page": "Research",
+    "text": "The Campana-Peternell Conjecture Implies the D-affine Conjecture (with Feliks Rączka)",
+    "url": "research.html#entry-15"
   },
   {
     "title": "Terminal Singularities of the Affine Closure of T*(SLn/[P, P]) - Appendix",
